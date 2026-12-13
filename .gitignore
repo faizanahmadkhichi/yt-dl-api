@@ -1,5 +1,0 @@
-.wrangler/
-.dev.vars
-*.secret
-.dl-sign-secret
-node_modules/
